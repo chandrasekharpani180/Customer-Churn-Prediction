@@ -14,5 +14,5 @@ by 5-fold cross-validated ROC-AUC. Run `python_train.py` for the metrics.
 
 ## Run
     pip install -r requirements.txt
-    Training_Data.py
-    StreamLit_App.py
+    python_train.py
+    app.py

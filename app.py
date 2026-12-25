@@ -1,12 +1,10 @@
 import joblib
 import pandas as pd
-from importlib import import_module
-
-st = import_module("streamlit")
+import streamlit as st
 
 st.set_page_config(page_title="Customer Churn Predictor")
 model = st.cache_resource(joblib.load)("model.joblib")
-data = pd.read_csv("data/churn.csv")
+data = pd.read_csv("churn.csv")
 
 st.title("Customer Churn Predictor")
 st.write("Enter a customer's details to estimate their churn risk.")

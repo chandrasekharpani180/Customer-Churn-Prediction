@@ -1,6 +1,12 @@
 # Customer Churn Analysis and Prediction
-EDA, Power BI dashboard, Machine Learning model and Streamlit app on the IBM Telco
+EDA, Power BI dashboard, machine learning model and Streamlit app on the IBM Telco
 Customer Churn sample dataset (7,043 customers).
+
+**Live app:** https://customer-churn-prediction-fpct8ahl3tzkrybt5gy76y.streamlit.app/
+
+## Dashboard
+![Overview](dashboard_SS1.jpg)
+![Drivers](dashboard_SS2.jpg)
 
 ## Findings
 - Overall churn is about 27%.
@@ -10,9 +16,9 @@ Customer Churn sample dataset (7,043 customers).
 
 ## Model
 Logistic regression (class-balanced), compared with random forest and gradient boosting
-by 5-fold cross-validated ROC-AUC. Run `python_train.py` for the metrics.
+by 5-fold cross-validated ROC-AUC. The app scores one customer or a CSV/Excel file.
 
 ## Run
     pip install -r requirements.txt
-    python_train.py
-    app.py
+    python python_train.py
+    streamlit run app.py

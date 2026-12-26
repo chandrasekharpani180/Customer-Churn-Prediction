@@ -2,6 +2,8 @@
 EDA, Power BI dashboard, machine learning model and Streamlit app on the IBM Telco
 Customer Churn sample dataset (7,043 customers).
 
+[Full project documentation](PROJECT_DOCUMENTATION.md)
+
 **Live app:** https://customer-churn-prediction-fpct8ahl3tzkrybt5gy76y.streamlit.app/
 
 ## Dashboard
